@@ -97,6 +97,7 @@
 - [How to Remove a Background from an Image Online for Free](https://geoimagetagger.com/blog/how-to-remove-background-from-image-online-free)
 - [How to Compress Images Without Losing EXIF, GPS, IPTC or XMP Metadata](https://geoimagetagger.com/blog/compress-images-without-losing-metadata)
 - [How to Convert HEIC, JPG, PNG and WebP Without Losing Image Metadata](https://geoimagetagger.com/blog/convert-images-without-losing-metadata)
+- [How to Add GPS Coordinates to Photos Online: A Step-by-Step Geotagging Guide](https://geoimagetagger.com/blog/add-gps-coordinates-to-photos-online)
 
 ## 🔗 Connect
 
