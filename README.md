@@ -98,6 +98,7 @@
 - [How to Compress Images Without Losing EXIF, GPS, IPTC or XMP Metadata](https://geoimagetagger.com/blog/compress-images-without-losing-metadata)
 - [How to Convert HEIC, JPG, PNG and WebP Without Losing Image Metadata](https://geoimagetagger.com/blog/convert-images-without-losing-metadata)
 - [How to Add GPS Coordinates to Photos Online: A Step-by-Step Geotagging Guide](https://geoimagetagger.com/blog/add-gps-coordinates-to-photos-online)
+- [How to Edit EXIF, GPS, Copyright and Photo Metadata Online](https://geoimagetagger.com/blog/edit-exif-gps-copyright-photo-metadata-online)
 
 ## 🔗 Connect
 
